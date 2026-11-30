@@ -10,7 +10,7 @@ require (
 	github.com/gofrs/uuid/v5 v5.5.1
 	github.com/larksuite/oapi-sdk-go/v3 v3.14.0
 	github.com/mojocn/base64Captcha v1.3.8
-	github.com/redis/go-redis/v9 v9.24.0
+	github.com/redis/go-redis/v9 v9.24.1
 	github.com/suyuan32/simple-admin-common v1.9.0
 	github.com/suyuan32/simple-admin-job v1.8.6
 	github.com/suyuan32/simple-admin-message-center v1.8.6
